@@ -49,3 +49,14 @@ def build_type_chart() -> list:
 
 # Tests
 # print(len(build_type_chart())) # 324
+
+def save_type_chart(rows: list, file_path: str) -> None:
+    """Writes the type chart rows to a CSV file."""
+    with open(file_path, "w") as output_file:
+        output_file.write("attack_type,defense_type,multiplier\n")
+        for attack_type, defense_type, multiplier in rows:
+            output_file.write(f"{attack_type},{defense_type},{multiplier}\n")
+
+
+# Tests
+# save_type_chart([("fire", "grass", 2.0)], "test_chart.csv")
