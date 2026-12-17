@@ -1,0 +1,921 @@
+name,type,category,power,accuracy,pp,display_name
+pound,normal,physical,40,100,35,Pound
+karate-chop,fighting,physical,50,100,25,Karate Chop
+double-slap,normal,physical,15,85,10,Double Slap
+comet-punch,normal,physical,18,85,15,Comet Punch
+mega-punch,normal,physical,80,85,20,Mega Punch
+pay-day,normal,physical,40,100,20,Pay Day
+fire-punch,fire,physical,75,100,15,Fire Punch
+ice-punch,ice,physical,75,100,15,Ice Punch
+thunder-punch,electric,physical,75,100,15,Thunder Punch
+scratch,normal,physical,40,100,35,Scratch
+vice-grip,normal,physical,55,100,30,Vise Grip
+guillotine,normal,physical,,30,5,Guillotine
+razor-wind,normal,special,80,100,10,Razor Wind
+swords-dance,normal,status,,,20,Swords Dance
+cut,normal,physical,50,95,30,Cut
+gust,flying,special,40,100,35,Gust
+wing-attack,flying,physical,60,100,35,Wing Attack
+whirlwind,normal,status,,,20,Whirlwind
+fly,flying,physical,90,95,15,Fly
+bind,normal,physical,15,85,20,Bind
+slam,normal,physical,80,75,20,Slam
+vine-whip,grass,physical,45,100,25,Vine Whip
+stomp,normal,physical,65,100,20,Stomp
+double-kick,fighting,physical,30,100,30,Double Kick
+mega-kick,normal,physical,120,75,5,Mega Kick
+jump-kick,fighting,physical,100,95,10,Jump Kick
+rolling-kick,fighting,physical,60,85,15,Rolling Kick
+sand-attack,ground,status,,100,15,Sand Attack
+headbutt,normal,physical,70,100,15,Headbutt
+horn-attack,normal,physical,65,100,25,Horn Attack
+fury-attack,normal,physical,15,85,20,Fury Attack
+horn-drill,normal,physical,,30,5,Horn Drill
+tackle,normal,physical,40,100,35,Tackle
+body-slam,normal,physical,85,100,15,Body Slam
+wrap,normal,physical,15,90,20,Wrap
+take-down,normal,physical,90,85,20,Take Down
+thrash,normal,physical,120,100,10,Thrash
+double-edge,normal,physical,120,100,15,Double-Edge
+tail-whip,normal,status,,100,30,Tail Whip
+poison-sting,poison,physical,15,100,35,Poison Sting
+twineedle,bug,physical,25,100,20,Twineedle
+pin-missile,bug,physical,25,95,20,Pin Missile
+leer,normal,status,,100,30,Leer
+bite,dark,physical,60,100,25,Bite
+growl,normal,status,,100,40,Growl
+roar,normal,status,,,20,Roar
+sing,normal,status,,55,15,Sing
+supersonic,normal,status,,55,20,Supersonic
+sonic-boom,normal,special,,90,20,Sonic Boom
+disable,normal,status,,100,20,Disable
+acid,poison,special,40,100,30,Acid
+ember,fire,special,40,100,25,Ember
+flamethrower,fire,special,90,100,15,Flamethrower
+mist,ice,status,,,30,Mist
+water-gun,water,special,40,100,25,Water Gun
+hydro-pump,water,special,110,80,5,Hydro Pump
+surf,water,special,90,100,15,Surf
+ice-beam,ice,special,90,100,10,Ice Beam
+blizzard,ice,special,110,70,5,Blizzard
+psybeam,psychic,special,65,100,20,Psybeam
+bubble-beam,water,special,65,100,20,Bubble Beam
+aurora-beam,ice,special,65,100,20,Aurora Beam
+hyper-beam,normal,special,150,90,5,Hyper Beam
+peck,flying,physical,35,100,35,Peck
+drill-peck,flying,physical,80,100,20,Drill Peck
+submission,fighting,physical,80,80,20,Submission
+low-kick,fighting,physical,,100,20,Low Kick
+counter,fighting,physical,,100,20,Counter
+seismic-toss,fighting,physical,,100,20,Seismic Toss
+strength,normal,physical,80,100,15,Strength
+absorb,grass,special,20,100,25,Absorb
+mega-drain,grass,special,40,100,15,Mega Drain
+leech-seed,grass,status,,90,10,Leech Seed
+growth,normal,status,,,20,Growth
+razor-leaf,grass,physical,55,95,25,Razor Leaf
+solar-beam,grass,special,120,100,10,Solar Beam
+poison-powder,poison,status,,75,35,Poison Powder
+stun-spore,grass,status,,75,30,Stun Spore
+sleep-powder,grass,status,,75,15,Sleep Powder
+petal-dance,grass,special,120,100,10,Petal Dance
+string-shot,bug,status,,95,40,String Shot
+dragon-rage,dragon,special,,100,10,Dragon Rage
+fire-spin,fire,special,35,85,15,Fire Spin
+thunder-shock,electric,special,40,100,30,Thunder Shock
+thunderbolt,electric,special,90,100,15,Thunderbolt
+thunder-wave,electric,status,,90,20,Thunder Wave
+thunder,electric,special,110,70,10,Thunder
+rock-throw,rock,physical,50,90,15,Rock Throw
+earthquake,ground,physical,100,100,10,Earthquake
+fissure,ground,physical,,30,5,Fissure
+dig,ground,physical,80,100,10,Dig
+toxic,poison,status,,90,10,Toxic
+confusion,psychic,special,50,100,25,Confusion
+psychic,psychic,special,90,100,10,Psychic
+hypnosis,psychic,status,,60,20,Hypnosis
+meditate,psychic,status,,,40,Meditate
+agility,psychic,status,,,30,Agility
+quick-attack,normal,physical,40,100,30,Quick Attack
+rage,normal,physical,20,100,20,Rage
+teleport,psychic,status,,,20,Teleport
+night-shade,ghost,special,,100,15,Night Shade
+mimic,normal,status,,,10,Mimic
+screech,normal,status,,85,40,Screech
+double-team,normal,status,,,15,Double Team
+recover,normal,status,,,5,Recover
+harden,normal,status,,,30,Harden
+minimize,normal,status,,,10,Minimize
+smokescreen,normal,status,,100,20,Smokescreen
+confuse-ray,ghost,status,,100,10,Confuse Ray
+withdraw,water,status,,,40,Withdraw
+defense-curl,normal,status,,,40,Defense Curl
+barrier,psychic,status,,,20,Barrier
+light-screen,psychic,status,,,30,Light Screen
+haze,ice,status,,,30,Haze
+reflect,psychic,status,,,20,Reflect
+focus-energy,normal,status,,,30,Focus Energy
+bide,normal,physical,,,10,Bide
+metronome,normal,status,,,10,Metronome
+mirror-move,flying,status,,,20,Mirror Move
+self-destruct,normal,physical,200,100,5,Self-Destruct
+egg-bomb,normal,physical,100,75,10,Egg Bomb
+lick,ghost,physical,30,100,30,Lick
+smog,poison,special,30,70,20,Smog
+sludge,poison,special,65,100,20,Sludge
+bone-club,ground,physical,65,85,20,Bone Club
+fire-blast,fire,special,110,85,5,Fire Blast
+waterfall,water,physical,80,100,15,Waterfall
+clamp,water,physical,35,85,15,Clamp
+swift,normal,special,60,,20,Swift
+skull-bash,normal,physical,130,100,10,Skull Bash
+spike-cannon,normal,physical,20,100,15,Spike Cannon
+constrict,normal,physical,10,100,35,Constrict
+amnesia,psychic,status,,,20,Amnesia
+kinesis,psychic,status,,80,15,Kinesis
+soft-boiled,normal,status,,,5,Soft-Boiled
+high-jump-kick,fighting,physical,130,90,10,High Jump Kick
+glare,normal,status,,100,30,Glare
+dream-eater,psychic,special,100,100,15,Dream Eater
+poison-gas,poison,status,,90,40,Poison Gas
+barrage,normal,physical,15,85,20,Barrage
+leech-life,bug,physical,80,100,10,Leech Life
+lovely-kiss,normal,status,,75,10,Lovely Kiss
+sky-attack,flying,physical,140,90,5,Sky Attack
+transform,normal,status,,,10,Transform
+bubble,water,special,40,100,30,Bubble
+dizzy-punch,normal,physical,70,100,10,Dizzy Punch
+spore,grass,status,,100,15,Spore
+flash,normal,status,,100,20,Flash
+psywave,psychic,special,,100,15,Psywave
+splash,normal,status,,,40,Splash
+acid-armor,poison,status,,,20,Acid Armor
+crabhammer,water,physical,100,90,10,Crabhammer
+explosion,normal,physical,250,100,5,Explosion
+fury-swipes,normal,physical,18,80,15,Fury Swipes
+bonemerang,ground,physical,50,90,10,Bonemerang
+rest,psychic,status,,,5,Rest
+rock-slide,rock,physical,75,90,10,Rock Slide
+hyper-fang,normal,physical,80,90,15,Hyper Fang
+sharpen,normal,status,,,30,Sharpen
+conversion,normal,status,,,30,Conversion
+tri-attack,normal,special,80,100,10,Tri Attack
+super-fang,normal,physical,,90,10,Super Fang
+slash,normal,physical,70,100,20,Slash
+substitute,normal,status,,,10,Substitute
+struggle,normal,physical,50,,1,Struggle
+sketch,normal,status,,,1,Sketch
+triple-kick,fighting,physical,10,90,10,Triple Kick
+thief,dark,physical,60,100,25,Thief
+spider-web,bug,status,,,10,Spider Web
+mind-reader,normal,status,,,5,Mind Reader
+nightmare,ghost,status,,100,15,Nightmare
+flame-wheel,fire,physical,60,100,25,Flame Wheel
+snore,normal,special,50,100,15,Snore
+curse,ghost,status,,,10,Curse
+flail,normal,physical,,100,15,Flail
+conversion-2,normal,status,,,30,Conversion 2
+aeroblast,flying,special,100,95,5,Aeroblast
+cotton-spore,grass,status,,100,40,Cotton Spore
+reversal,fighting,physical,,100,15,Reversal
+spite,ghost,status,,100,10,Spite
+powder-snow,ice,special,40,100,25,Powder Snow
+protect,normal,status,,,10,Protect
+mach-punch,fighting,physical,40,100,30,Mach Punch
+scary-face,normal,status,,100,10,Scary Face
+feint-attack,dark,physical,60,,20,Feint Attack
+sweet-kiss,fairy,status,,75,10,Sweet Kiss
+belly-drum,normal,status,,,10,Belly Drum
+sludge-bomb,poison,special,90,100,10,Sludge Bomb
+mud-slap,ground,special,20,100,10,Mud-Slap
+octazooka,water,special,65,85,10,Octazooka
+spikes,ground,status,,,20,Spikes
+zap-cannon,electric,special,120,50,5,Zap Cannon
+foresight,normal,status,,,40,Foresight
+destiny-bond,ghost,status,,,5,Destiny Bond
+perish-song,normal,status,,,5,Perish Song
+icy-wind,ice,special,55,95,15,Icy Wind
+detect,fighting,status,,,5,Detect
+bone-rush,ground,physical,25,90,10,Bone Rush
+lock-on,normal,status,,,5,Lock-On
+outrage,dragon,physical,120,100,10,Outrage
+sandstorm,rock,status,,,10,Sandstorm
+giga-drain,grass,special,75,100,10,Giga Drain
+endure,normal,status,,,10,Endure
+charm,fairy,status,,100,20,Charm
+rollout,rock,physical,30,90,20,Rollout
+false-swipe,normal,physical,40,100,40,False Swipe
+swagger,normal,status,,85,15,Swagger
+milk-drink,normal,status,,,5,Milk Drink
+spark,electric,physical,65,100,20,Spark
+fury-cutter,bug,physical,40,95,20,Fury Cutter
+steel-wing,steel,physical,70,90,25,Steel Wing
+mean-look,normal,status,,,5,Mean Look
+attract,normal,status,,100,15,Attract
+sleep-talk,normal,status,,,10,Sleep Talk
+heal-bell,normal,status,,,5,Heal Bell
+return,normal,physical,,100,20,Return
+present,normal,physical,,90,15,Present
+frustration,normal,physical,,100,20,Frustration
+safeguard,normal,status,,,25,Safeguard
+pain-split,normal,status,,,20,Pain Split
+sacred-fire,fire,physical,100,95,5,Sacred Fire
+magnitude,ground,physical,,100,30,Magnitude
+dynamic-punch,fighting,physical,100,50,5,Dynamic Punch
+megahorn,bug,physical,120,85,10,Megahorn
+dragon-breath,dragon,special,60,100,20,Dragon Breath
+baton-pass,normal,status,,,40,Baton Pass
+encore,normal,status,,100,5,Encore
+pursuit,dark,physical,40,100,20,Pursuit
+rapid-spin,normal,physical,50,100,40,Rapid Spin
+sweet-scent,normal,status,,100,20,Sweet Scent
+iron-tail,steel,physical,100,75,15,Iron Tail
+metal-claw,steel,physical,50,95,35,Metal Claw
+vital-throw,fighting,physical,70,,10,Vital Throw
+morning-sun,normal,status,,,5,Morning Sun
+synthesis,grass,status,,,5,Synthesis
+moonlight,fairy,status,,,5,Moonlight
+hidden-power,normal,special,60,100,15,Hidden Power
+cross-chop,fighting,physical,100,80,5,Cross Chop
+twister,dragon,special,40,100,20,Twister
+rain-dance,water,status,,,5,Rain Dance
+sunny-day,fire,status,,,5,Sunny Day
+crunch,dark,physical,80,100,15,Crunch
+mirror-coat,psychic,special,,100,20,Mirror Coat
+psych-up,normal,status,,,10,Psych Up
+extreme-speed,normal,physical,80,100,5,Extreme Speed
+ancient-power,rock,special,60,100,5,Ancient Power
+shadow-ball,ghost,special,80,100,15,Shadow Ball
+future-sight,psychic,special,120,100,10,Future Sight
+rock-smash,fighting,physical,40,100,15,Rock Smash
+whirlpool,water,special,35,85,15,Whirlpool
+beat-up,dark,physical,,100,10,Beat Up
+fake-out,normal,physical,40,100,10,Fake Out
+uproar,normal,special,90,100,10,Uproar
+stockpile,normal,status,,,20,Stockpile
+spit-up,normal,special,,100,10,Spit Up
+swallow,normal,status,,,10,Swallow
+heat-wave,fire,special,95,90,10,Heat Wave
+hail,ice,status,,,10,Hail
+torment,dark,status,,100,15,Torment
+flatter,dark,status,,100,15,Flatter
+will-o-wisp,fire,status,,85,15,Will-O-Wisp
+memento,dark,status,,100,10,Memento
+facade,normal,physical,70,100,20,Facade
+focus-punch,fighting,physical,150,100,20,Focus Punch
+smelling-salts,normal,physical,70,100,10,Smelling Salts
+follow-me,normal,status,,,20,Follow Me
+nature-power,normal,status,,,20,Nature Power
+charge,electric,status,,,20,Charge
+taunt,dark,status,,100,20,Taunt
+helping-hand,normal,status,,,20,Helping Hand
+trick,psychic,status,,100,10,Trick
+role-play,psychic,status,,,10,Role Play
+wish,normal,status,,,10,Wish
+assist,normal,status,,,20,Assist
+ingrain,grass,status,,,20,Ingrain
+superpower,fighting,physical,120,100,5,Superpower
+magic-coat,psychic,status,,,15,Magic Coat
+recycle,normal,status,,,10,Recycle
+revenge,fighting,physical,60,100,10,Revenge
+brick-break,fighting,physical,75,100,15,Brick Break
+yawn,normal,status,,,10,Yawn
+knock-off,dark,physical,65,100,20,Knock Off
+endeavor,normal,physical,,100,5,Endeavor
+eruption,fire,special,150,100,5,Eruption
+skill-swap,psychic,status,,,10,Skill Swap
+imprison,psychic,status,,,10,Imprison
+refresh,normal,status,,,20,Refresh
+grudge,ghost,status,,,5,Grudge
+snatch,dark,status,,,10,Snatch
+secret-power,normal,physical,70,100,20,Secret Power
+dive,water,physical,80,100,10,Dive
+arm-thrust,fighting,physical,15,100,20,Arm Thrust
+camouflage,normal,status,,,20,Camouflage
+tail-glow,bug,status,,,20,Tail Glow
+luster-purge,psychic,special,95,100,5,Luster Purge
+mist-ball,psychic,special,95,100,5,Mist Ball
+feather-dance,flying,status,,100,15,Feather Dance
+teeter-dance,normal,status,,100,20,Teeter Dance
+blaze-kick,fire,physical,85,90,10,Blaze Kick
+mud-sport,ground,status,,,15,Mud Sport
+ice-ball,ice,physical,30,90,20,Ice Ball
+needle-arm,grass,physical,60,100,15,Needle Arm
+slack-off,normal,status,,,5,Slack Off
+hyper-voice,normal,special,90,100,10,Hyper Voice
+poison-fang,poison,physical,50,100,15,Poison Fang
+crush-claw,normal,physical,75,95,10,Crush Claw
+blast-burn,fire,special,150,90,5,Blast Burn
+hydro-cannon,water,special,150,90,5,Hydro Cannon
+meteor-mash,steel,physical,90,90,10,Meteor Mash
+astonish,ghost,physical,30,100,15,Astonish
+weather-ball,normal,special,50,100,10,Weather Ball
+aromatherapy,grass,status,,,5,Aromatherapy
+fake-tears,dark,status,,100,20,Fake Tears
+air-cutter,flying,special,60,95,25,Air Cutter
+overheat,fire,special,130,90,5,Overheat
+odor-sleuth,normal,status,,,40,Odor Sleuth
+rock-tomb,rock,physical,60,95,15,Rock Tomb
+silver-wind,bug,special,60,100,5,Silver Wind
+metal-sound,steel,status,,85,40,Metal Sound
+grass-whistle,grass,status,,55,15,Grass Whistle
+tickle,normal,status,,100,20,Tickle
+cosmic-power,psychic,status,,,20,Cosmic Power
+water-spout,water,special,150,100,5,Water Spout
+signal-beam,bug,special,75,100,15,Signal Beam
+shadow-punch,ghost,physical,60,,20,Shadow Punch
+extrasensory,psychic,special,80,100,20,Extrasensory
+sky-uppercut,fighting,physical,85,90,15,Sky Uppercut
+sand-tomb,ground,physical,35,85,15,Sand Tomb
+sheer-cold,ice,special,,30,5,Sheer Cold
+muddy-water,water,special,90,85,10,Muddy Water
+bullet-seed,grass,physical,25,100,30,Bullet Seed
+aerial-ace,flying,physical,60,,20,Aerial Ace
+icicle-spear,ice,physical,25,100,30,Icicle Spear
+iron-defense,steel,status,,,15,Iron Defense
+block,normal,status,,,5,Block
+howl,normal,status,,,40,Howl
+dragon-claw,dragon,physical,80,100,15,Dragon Claw
+frenzy-plant,grass,special,150,90,5,Frenzy Plant
+bulk-up,fighting,status,,,20,Bulk Up
+bounce,flying,physical,85,85,5,Bounce
+mud-shot,ground,special,55,95,15,Mud Shot
+poison-tail,poison,physical,50,100,25,Poison Tail
+covet,normal,physical,60,100,25,Covet
+volt-tackle,electric,physical,120,100,15,Volt Tackle
+magical-leaf,grass,special,60,,20,Magical Leaf
+water-sport,water,status,,,15,Water Sport
+calm-mind,psychic,status,,,20,Calm Mind
+leaf-blade,grass,physical,90,100,15,Leaf Blade
+dragon-dance,dragon,status,,,20,Dragon Dance
+rock-blast,rock,physical,25,90,10,Rock Blast
+shock-wave,electric,special,60,,20,Shock Wave
+water-pulse,water,special,60,100,20,Water Pulse
+doom-desire,steel,special,140,100,5,Doom Desire
+psycho-boost,psychic,special,140,90,5,Psycho Boost
+roost,flying,status,,,5,Roost
+gravity,psychic,status,,,5,Gravity
+miracle-eye,psychic,status,,,40,Miracle Eye
+wake-up-slap,fighting,physical,70,100,10,Wake-Up Slap
+hammer-arm,fighting,physical,100,90,10,Hammer Arm
+gyro-ball,steel,physical,,100,5,Gyro Ball
+healing-wish,psychic,status,,,10,Healing Wish
+brine,water,special,65,100,10,Brine
+natural-gift,normal,physical,,100,15,Natural Gift
+feint,normal,physical,30,100,10,Feint
+pluck,flying,physical,60,100,20,Pluck
+tailwind,flying,status,,,15,Tailwind
+acupressure,normal,status,,,30,Acupressure
+metal-burst,steel,physical,,100,10,Metal Burst
+u-turn,bug,physical,70,100,20,U-turn
+close-combat,fighting,physical,120,100,5,Close Combat
+payback,dark,physical,50,100,10,Payback
+assurance,dark,physical,60,100,10,Assurance
+embargo,dark,status,,100,15,Embargo
+fling,dark,physical,,100,10,Fling
+psycho-shift,psychic,status,,100,10,Psycho Shift
+trump-card,normal,special,,,5,Trump Card
+heal-block,psychic,status,,100,15,Heal Block
+wring-out,normal,special,,100,5,Wring Out
+power-trick,psychic,status,,,10,Power Trick
+gastro-acid,poison,status,,100,10,Gastro Acid
+lucky-chant,normal,status,,,30,Lucky Chant
+me-first,normal,status,,,20,Me First
+copycat,normal,status,,,20,Copycat
+power-swap,psychic,status,,,10,Power Swap
+guard-swap,psychic,status,,,10,Guard Swap
+punishment,dark,physical,,100,5,Punishment
+last-resort,normal,physical,140,100,5,Last Resort
+worry-seed,grass,status,,100,10,Worry Seed
+sucker-punch,dark,physical,70,100,5,Sucker Punch
+toxic-spikes,poison,status,,,20,Toxic Spikes
+heart-swap,psychic,status,,,10,Heart Swap
+aqua-ring,water,status,,,20,Aqua Ring
+magnet-rise,electric,status,,,10,Magnet Rise
+flare-blitz,fire,physical,120,100,15,Flare Blitz
+force-palm,fighting,physical,60,100,10,Force Palm
+aura-sphere,fighting,special,80,,20,Aura Sphere
+rock-polish,rock,status,,,20,Rock Polish
+poison-jab,poison,physical,80,100,20,Poison Jab
+dark-pulse,dark,special,80,100,15,Dark Pulse
+night-slash,dark,physical,70,100,15,Night Slash
+aqua-tail,water,physical,90,90,10,Aqua Tail
+seed-bomb,grass,physical,80,100,15,Seed Bomb
+air-slash,flying,special,75,95,15,Air Slash
+x-scissor,bug,physical,80,100,15,X-Scissor
+bug-buzz,bug,special,90,100,10,Bug Buzz
+dragon-pulse,dragon,special,85,100,10,Dragon Pulse
+dragon-rush,dragon,physical,100,75,10,Dragon Rush
+power-gem,rock,special,80,100,20,Power Gem
+drain-punch,fighting,physical,75,100,10,Drain Punch
+vacuum-wave,fighting,special,40,100,30,Vacuum Wave
+focus-blast,fighting,special,120,70,5,Focus Blast
+energy-ball,grass,special,90,100,10,Energy Ball
+brave-bird,flying,physical,120,100,15,Brave Bird
+earth-power,ground,special,90,100,10,Earth Power
+switcheroo,dark,status,,100,10,Switcheroo
+giga-impact,normal,physical,150,90,5,Giga Impact
+nasty-plot,dark,status,,,20,Nasty Plot
+bullet-punch,steel,physical,40,100,30,Bullet Punch
+avalanche,ice,physical,60,100,10,Avalanche
+ice-shard,ice,physical,40,100,30,Ice Shard
+shadow-claw,ghost,physical,70,100,15,Shadow Claw
+thunder-fang,electric,physical,65,95,15,Thunder Fang
+ice-fang,ice,physical,65,95,15,Ice Fang
+fire-fang,fire,physical,65,95,15,Fire Fang
+shadow-sneak,ghost,physical,40,100,30,Shadow Sneak
+mud-bomb,ground,special,65,85,10,Mud Bomb
+psycho-cut,psychic,physical,70,100,20,Psycho Cut
+zen-headbutt,psychic,physical,80,90,15,Zen Headbutt
+mirror-shot,steel,special,65,85,10,Mirror Shot
+flash-cannon,steel,special,80,100,10,Flash Cannon
+rock-climb,normal,physical,90,85,20,Rock Climb
+defog,flying,status,,,15,Defog
+trick-room,psychic,status,,,5,Trick Room
+draco-meteor,dragon,special,130,90,5,Draco Meteor
+discharge,electric,special,80,100,15,Discharge
+lava-plume,fire,special,80,100,15,Lava Plume
+leaf-storm,grass,special,130,90,5,Leaf Storm
+power-whip,grass,physical,120,85,10,Power Whip
+rock-wrecker,rock,physical,150,90,5,Rock Wrecker
+cross-poison,poison,physical,70,100,20,Cross Poison
+gunk-shot,poison,physical,120,80,5,Gunk Shot
+iron-head,steel,physical,80,100,15,Iron Head
+magnet-bomb,steel,physical,60,,20,Magnet Bomb
+stone-edge,rock,physical,100,80,5,Stone Edge
+captivate,normal,status,,100,20,Captivate
+stealth-rock,rock,status,,,20,Stealth Rock
+grass-knot,grass,special,,100,20,Grass Knot
+chatter,flying,special,65,100,20,Chatter
+judgment,normal,special,100,100,10,Judgment
+bug-bite,bug,physical,60,100,20,Bug Bite
+charge-beam,electric,special,50,90,10,Charge Beam
+wood-hammer,grass,physical,120,100,15,Wood Hammer
+aqua-jet,water,physical,40,100,20,Aqua Jet
+attack-order,bug,physical,90,100,15,Attack Order
+defend-order,bug,status,,,10,Defend Order
+heal-order,bug,status,,,10,Heal Order
+head-smash,rock,physical,150,80,5,Head Smash
+double-hit,normal,physical,35,90,10,Double Hit
+roar-of-time,dragon,special,150,90,5,Roar of Time
+spacial-rend,dragon,special,100,95,5,Spacial Rend
+lunar-dance,psychic,status,,,10,Lunar Dance
+crush-grip,normal,physical,,100,5,Crush Grip
+magma-storm,fire,special,100,75,5,Magma Storm
+dark-void,dark,status,,50,10,Dark Void
+seed-flare,grass,special,120,85,5,Seed Flare
+ominous-wind,ghost,special,60,100,5,Ominous Wind
+shadow-force,ghost,physical,120,100,5,Shadow Force
+hone-claws,dark,status,,,15,Hone Claws
+wide-guard,rock,status,,,10,Wide Guard
+guard-split,psychic,status,,,10,Guard Split
+power-split,psychic,status,,,10,Power Split
+wonder-room,psychic,status,,,10,Wonder Room
+psyshock,psychic,special,80,100,10,Psyshock
+venoshock,poison,special,65,100,10,Venoshock
+autotomize,steel,status,,,15,Autotomize
+rage-powder,bug,status,,,20,Rage Powder
+telekinesis,psychic,status,,,15,Telekinesis
+magic-room,psychic,status,,,10,Magic Room
+smack-down,rock,physical,50,100,15,Smack Down
+storm-throw,fighting,physical,60,100,10,Storm Throw
+flame-burst,fire,special,70,100,15,Flame Burst
+sludge-wave,poison,special,95,100,10,Sludge Wave
+quiver-dance,bug,status,,,20,Quiver Dance
+heavy-slam,steel,physical,,100,10,Heavy Slam
+synchronoise,psychic,special,120,100,10,Synchronoise
+electro-ball,electric,special,,100,10,Electro Ball
+soak,water,status,,100,20,Soak
+flame-charge,fire,physical,50,100,20,Flame Charge
+coil,poison,status,,,20,Coil
+low-sweep,fighting,physical,65,100,20,Low Sweep
+acid-spray,poison,special,40,100,20,Acid Spray
+foul-play,dark,physical,95,100,15,Foul Play
+simple-beam,normal,status,,100,15,Simple Beam
+entrainment,normal,status,,100,15,Entrainment
+after-you,normal,status,,,15,After You
+round,normal,special,60,100,15,Round
+echoed-voice,normal,special,40,100,15,Echoed Voice
+chip-away,normal,physical,70,100,20,Chip Away
+clear-smog,poison,special,50,,15,Clear Smog
+stored-power,psychic,special,20,100,10,Stored Power
+quick-guard,fighting,status,,,15,Quick Guard
+ally-switch,psychic,status,,,15,Ally Switch
+scald,water,special,80,100,15,Scald
+shell-smash,normal,status,,,15,Shell Smash
+heal-pulse,psychic,status,,,10,Heal Pulse
+hex,ghost,special,65,100,10,Hex
+sky-drop,flying,physical,60,100,10,Sky Drop
+shift-gear,steel,status,,,10,Shift Gear
+circle-throw,fighting,physical,60,90,10,Circle Throw
+incinerate,fire,special,60,100,15,Incinerate
+quash,dark,status,,100,15,Quash
+acrobatics,flying,physical,55,100,15,Acrobatics
+reflect-type,normal,status,,,15,Reflect Type
+retaliate,normal,physical,70,100,5,Retaliate
+final-gambit,fighting,special,,100,5,Final Gambit
+bestow,normal,status,,,15,Bestow
+inferno,fire,special,100,50,5,Inferno
+water-pledge,water,special,80,100,10,Water Pledge
+fire-pledge,fire,special,80,100,10,Fire Pledge
+grass-pledge,grass,special,80,100,10,Grass Pledge
+volt-switch,electric,special,70,100,20,Volt Switch
+struggle-bug,bug,special,50,100,20,Struggle Bug
+bulldoze,ground,physical,60,100,20,Bulldoze
+frost-breath,ice,special,60,90,10,Frost Breath
+dragon-tail,dragon,physical,60,90,10,Dragon Tail
+work-up,normal,status,,,30,Work Up
+electroweb,electric,special,55,95,15,Electroweb
+wild-charge,electric,physical,90,100,15,Wild Charge
+drill-run,ground,physical,80,95,10,Drill Run
+dual-chop,dragon,physical,40,90,15,Dual Chop
+heart-stamp,psychic,physical,60,100,25,Heart Stamp
+horn-leech,grass,physical,75,100,10,Horn Leech
+sacred-sword,fighting,physical,90,100,15,Sacred Sword
+razor-shell,water,physical,75,95,10,Razor Shell
+heat-crash,fire,physical,,100,10,Heat Crash
+leaf-tornado,grass,special,65,90,10,Leaf Tornado
+steamroller,bug,physical,65,100,20,Steamroller
+cotton-guard,grass,status,,,10,Cotton Guard
+night-daze,dark,special,85,95,10,Night Daze
+psystrike,psychic,special,100,100,10,Psystrike
+tail-slap,normal,physical,25,85,10,Tail Slap
+hurricane,flying,special,110,70,10,Hurricane
+head-charge,normal,physical,120,100,15,Head Charge
+gear-grind,steel,physical,50,85,15,Gear Grind
+searing-shot,fire,special,100,100,5,Searing Shot
+techno-blast,normal,special,120,100,5,Techno Blast
+relic-song,normal,special,75,100,10,Relic Song
+secret-sword,fighting,special,85,100,10,Secret Sword
+glaciate,ice,special,65,95,10,Glaciate
+bolt-strike,electric,physical,130,85,5,Bolt Strike
+blue-flare,fire,special,130,85,5,Blue Flare
+fiery-dance,fire,special,80,100,10,Fiery Dance
+freeze-shock,ice,physical,140,90,5,Freeze Shock
+ice-burn,ice,special,140,90,5,Ice Burn
+snarl,dark,special,55,95,15,Snarl
+icicle-crash,ice,physical,85,90,10,Icicle Crash
+v-create,fire,physical,180,95,5,V-create
+fusion-flare,fire,special,100,100,5,Fusion Flare
+fusion-bolt,electric,physical,100,100,5,Fusion Bolt
+flying-press,fighting,physical,100,95,10,Flying Press
+mat-block,fighting,status,,,10,Mat Block
+belch,poison,special,120,90,10,Belch
+rototiller,ground,status,,,10,Rototiller
+sticky-web,bug,status,,,20,Sticky Web
+fell-stinger,bug,physical,50,100,25,Fell Stinger
+phantom-force,ghost,physical,90,100,10,Phantom Force
+trick-or-treat,ghost,status,,100,20,Trick-or-Treat
+noble-roar,normal,status,,100,30,Noble Roar
+ion-deluge,electric,status,,,25,Ion Deluge
+parabolic-charge,electric,special,65,100,20,Parabolic Charge
+forests-curse,grass,status,,100,20,Forest’s Curse
+petal-blizzard,grass,physical,90,100,15,Petal Blizzard
+freeze-dry,ice,special,70,100,20,Freeze-Dry
+disarming-voice,fairy,special,40,,15,Disarming Voice
+parting-shot,dark,status,,100,20,Parting Shot
+topsy-turvy,dark,status,,,20,Topsy-Turvy
+draining-kiss,fairy,special,50,100,10,Draining Kiss
+crafty-shield,fairy,status,,,10,Crafty Shield
+flower-shield,fairy,status,,,10,Flower Shield
+grassy-terrain,grass,status,,,10,Grassy Terrain
+misty-terrain,fairy,status,,,10,Misty Terrain
+electrify,electric,status,,,20,Electrify
+play-rough,fairy,physical,90,90,10,Play Rough
+fairy-wind,fairy,special,40,100,30,Fairy Wind
+moonblast,fairy,special,95,100,15,Moonblast
+boomburst,normal,special,140,100,10,Boomburst
+fairy-lock,fairy,status,,,10,Fairy Lock
+kings-shield,steel,status,,,10,King’s Shield
+play-nice,normal,status,,,20,Play Nice
+confide,normal,status,,,20,Confide
+diamond-storm,rock,physical,100,95,5,Diamond Storm
+steam-eruption,water,special,110,95,5,Steam Eruption
+hyperspace-hole,psychic,special,80,,5,Hyperspace Hole
+water-shuriken,water,special,15,100,20,Water Shuriken
+mystical-fire,fire,special,75,100,10,Mystical Fire
+spiky-shield,grass,status,,,10,Spiky Shield
+aromatic-mist,fairy,status,,,20,Aromatic Mist
+eerie-impulse,electric,status,,100,15,Eerie Impulse
+venom-drench,poison,status,,100,20,Venom Drench
+powder,bug,status,,100,20,Powder
+geomancy,fairy,status,,,10,Geomancy
+magnetic-flux,electric,status,,,20,Magnetic Flux
+happy-hour,normal,status,,,30,Happy Hour
+electric-terrain,electric,status,,,10,Electric Terrain
+dazzling-gleam,fairy,special,80,100,10,Dazzling Gleam
+celebrate,normal,status,,,40,Celebrate
+hold-hands,normal,status,,,40,Hold Hands
+baby-doll-eyes,fairy,status,,100,30,Baby-Doll Eyes
+nuzzle,electric,physical,20,100,20,Nuzzle
+hold-back,normal,physical,40,100,40,Hold Back
+infestation,bug,special,20,100,20,Infestation
+power-up-punch,fighting,physical,40,100,20,Power-Up Punch
+oblivion-wing,flying,special,80,100,10,Oblivion Wing
+thousand-arrows,ground,physical,90,100,10,Thousand Arrows
+thousand-waves,ground,physical,90,100,10,Thousand Waves
+lands-wrath,ground,physical,90,100,10,Land’s Wrath
+light-of-ruin,fairy,special,140,90,5,Light of Ruin
+origin-pulse,water,special,110,85,10,Origin Pulse
+precipice-blades,ground,physical,120,85,10,Precipice Blades
+dragon-ascent,flying,physical,120,100,5,Dragon Ascent
+hyperspace-fury,dark,physical,100,,5,Hyperspace Fury
+breakneck-blitz--physical,normal,physical,,,1,Breakneck Blitz
+breakneck-blitz--special,normal,special,,,1,Breakneck Blitz
+all-out-pummeling--physical,fighting,physical,,,1,All-Out Pummeling
+all-out-pummeling--special,fighting,special,,,1,All-Out Pummeling
+supersonic-skystrike--physical,flying,physical,,,1,Supersonic Skystrike
+supersonic-skystrike--special,flying,special,,,1,Supersonic Skystrike
+acid-downpour--physical,poison,physical,,,1,Acid Downpour
+acid-downpour--special,poison,special,,,1,Acid Downpour
+tectonic-rage--physical,ground,physical,,,1,Tectonic Rage
+tectonic-rage--special,ground,special,,,1,Tectonic Rage
+continental-crush--physical,rock,physical,,,1,Continental Crush
+continental-crush--special,rock,special,,,1,Continental Crush
+savage-spin-out--physical,bug,physical,,,1,Savage Spin-Out
+savage-spin-out--special,bug,special,,,1,Savage Spin-Out
+never-ending-nightmare--physical,ghost,physical,,,1,Never-Ending Nightmare
+never-ending-nightmare--special,ghost,special,,,1,Never-Ending Nightmare
+corkscrew-crash--physical,steel,physical,,,1,Corkscrew Crash
+corkscrew-crash--special,steel,special,,,1,Corkscrew Crash
+inferno-overdrive--physical,fire,physical,,,1,Inferno Overdrive
+inferno-overdrive--special,fire,special,,,1,Inferno Overdrive
+hydro-vortex--physical,water,physical,,,1,Hydro Vortex
+hydro-vortex--special,water,special,,,1,Hydro Vortex
+bloom-doom--physical,grass,physical,,,1,Bloom Doom
+bloom-doom--special,grass,special,,,1,Bloom Doom
+gigavolt-havoc--physical,electric,physical,,,1,Gigavolt Havoc
+gigavolt-havoc--special,electric,special,,,1,Gigavolt Havoc
+shattered-psyche--physical,psychic,physical,,,1,Shattered Psyche
+shattered-psyche--special,psychic,special,,,1,Shattered Psyche
+subzero-slammer--physical,ice,physical,,,1,Subzero Slammer
+subzero-slammer--special,ice,special,,,1,Subzero Slammer
+devastating-drake--physical,dragon,physical,,,1,Devastating Drake
+devastating-drake--special,dragon,special,,,1,Devastating Drake
+black-hole-eclipse--physical,dark,physical,,,1,Black Hole Eclipse
+black-hole-eclipse--special,dark,special,,,1,Black Hole Eclipse
+twinkle-tackle--physical,fairy,physical,,,1,Twinkle Tackle
+twinkle-tackle--special,fairy,special,,,1,Twinkle Tackle
+catastropika,electric,physical,210,,1,Catastropika
+shore-up,ground,status,,,5,Shore Up
+first-impression,bug,physical,90,100,10,First Impression
+baneful-bunker,poison,status,,,10,Baneful Bunker
+spirit-shackle,ghost,physical,80,100,10,Spirit Shackle
+darkest-lariat,dark,physical,85,100,10,Darkest Lariat
+sparkling-aria,water,special,90,100,10,Sparkling Aria
+ice-hammer,ice,physical,100,90,10,Ice Hammer
+floral-healing,fairy,status,,,10,Floral Healing
+high-horsepower,ground,physical,95,95,10,High Horsepower
+strength-sap,grass,status,,100,10,Strength Sap
+solar-blade,grass,physical,125,100,10,Solar Blade
+leafage,grass,physical,40,100,40,Leafage
+spotlight,normal,status,,,15,Spotlight
+toxic-thread,poison,status,,100,20,Toxic Thread
+laser-focus,normal,status,,,30,Laser Focus
+gear-up,steel,status,,,20,Gear Up
+throat-chop,dark,physical,80,100,15,Throat Chop
+pollen-puff,bug,special,90,100,15,Pollen Puff
+anchor-shot,steel,physical,80,100,20,Anchor Shot
+psychic-terrain,psychic,status,,,10,Psychic Terrain
+lunge,bug,physical,80,100,15,Lunge
+fire-lash,fire,physical,80,100,15,Fire Lash
+power-trip,dark,physical,20,100,10,Power Trip
+burn-up,fire,special,130,100,5,Burn Up
+speed-swap,psychic,status,,,10,Speed Swap
+smart-strike,steel,physical,70,,10,Smart Strike
+purify,poison,status,,,20,Purify
+revelation-dance,normal,special,90,100,15,Revelation Dance
+core-enforcer,dragon,special,100,100,10,Core Enforcer
+trop-kick,grass,physical,70,100,15,Trop Kick
+instruct,psychic,status,,,15,Instruct
+beak-blast,flying,physical,100,100,15,Beak Blast
+clanging-scales,dragon,special,110,100,5,Clanging Scales
+dragon-hammer,dragon,physical,90,100,15,Dragon Hammer
+brutal-swing,dark,physical,60,100,20,Brutal Swing
+aurora-veil,ice,status,,,20,Aurora Veil
+sinister-arrow-raid,ghost,physical,180,,1,Sinister Arrow Raid
+malicious-moonsault,dark,physical,180,,1,Malicious Moonsault
+oceanic-operetta,water,special,195,,1,Oceanic Operetta
+guardian-of-alola,fairy,special,,,1,Guardian of Alola
+soul-stealing-7-star-strike,ghost,physical,195,,1,Soul-Stealing 7-Star Strike
+stoked-sparksurfer,electric,special,175,,1,Stoked Sparksurfer
+pulverizing-pancake,normal,physical,210,,1,Pulverizing Pancake
+extreme-evoboost,normal,status,,,1,Extreme Evoboost
+genesis-supernova,psychic,special,185,,1,Genesis Supernova
+shell-trap,fire,special,150,100,5,Shell Trap
+fleur-cannon,fairy,special,130,90,5,Fleur Cannon
+psychic-fangs,psychic,physical,85,100,10,Psychic Fangs
+stomping-tantrum,ground,physical,75,100,10,Stomping Tantrum
+shadow-bone,ghost,physical,85,100,10,Shadow Bone
+accelerock,rock,physical,40,100,20,Accelerock
+liquidation,water,physical,85,100,10,Liquidation
+prismatic-laser,psychic,special,160,100,10,Prismatic Laser
+spectral-thief,ghost,physical,90,100,10,Spectral Thief
+sunsteel-strike,steel,physical,100,100,5,Sunsteel Strike
+moongeist-beam,ghost,special,100,100,5,Moongeist Beam
+tearful-look,normal,status,,,20,Tearful Look
+zing-zap,electric,physical,80,100,10,Zing Zap
+natures-madness,fairy,special,,90,10,Nature’s Madness
+multi-attack,normal,physical,120,100,10,Multi-Attack
+10-000-000-volt-thunderbolt,electric,special,195,,1,10,000,000 Volt Thunderbolt
+mind-blown,fire,special,150,100,5,Mind Blown
+plasma-fists,electric,physical,100,100,15,Plasma Fists
+photon-geyser,psychic,special,100,100,5,Photon Geyser
+light-that-burns-the-sky,psychic,special,200,,1,Light That Burns the Sky
+searing-sunraze-smash,steel,physical,200,,1,Searing Sunraze Smash
+menacing-moonraze-maelstrom,ghost,special,200,,1,Menacing Moonraze Maelstrom
+lets-snuggle-forever,fairy,physical,190,,1,Let’s Snuggle Forever
+splintered-stormshards,rock,physical,190,,1,Splintered Stormshards
+clangorous-soulblaze,dragon,special,185,,1,Clangorous Soulblaze
+zippy-zap,electric,physical,80,100,10,Zippy Zap
+splishy-splash,water,special,90,100,15,Splishy Splash
+floaty-fall,flying,physical,90,95,15,Floaty Fall
+pika-papow,electric,special,,,20,Pika Papow
+bouncy-bubble,water,special,60,100,20,Bouncy Bubble
+buzzy-buzz,electric,special,60,100,20,Buzzy Buzz
+sizzly-slide,fire,physical,60,100,20,Sizzly Slide
+glitzy-glow,psychic,special,80,95,15,Glitzy Glow
+baddy-bad,dark,special,80,95,15,Baddy Bad
+sappy-seed,grass,physical,100,90,10,Sappy Seed
+freezy-frost,ice,special,100,90,10,Freezy Frost
+sparkly-swirl,fairy,special,120,85,5,Sparkly Swirl
+veevee-volley,normal,physical,,,20,Veevee Volley
+double-iron-bash,steel,physical,60,100,5,Double Iron Bash
+max-guard,normal,status,,,10,Max Guard
+dynamax-cannon,dragon,special,100,100,5,Dynamax Cannon
+snipe-shot,water,special,80,100,15,Snipe Shot
+jaw-lock,dark,physical,80,100,10,Jaw Lock
+stuff-cheeks,normal,status,,,10,Stuff Cheeks
+no-retreat,fighting,status,,,5,No Retreat
+tar-shot,rock,status,,100,15,Tar Shot
+magic-powder,psychic,status,,100,20,Magic Powder
+dragon-darts,dragon,physical,50,100,10,Dragon Darts
+teatime,normal,status,,,10,Teatime
+octolock,fighting,status,,100,15,Octolock
+bolt-beak,electric,physical,85,100,10,Bolt Beak
+fishious-rend,water,physical,85,100,10,Fishious Rend
+court-change,normal,status,,100,10,Court Change
+max-flare,fire,physical,100,,10,Max Flare
+max-flutterby,bug,physical,10,,10,Max Flutterby
+max-lightning,electric,physical,10,,10,Max Lightning
+max-strike,normal,physical,10,,10,Max Strike
+max-knuckle,fighting,physical,10,,10,Max Knuckle
+max-phantasm,ghost,physical,10,,10,Max Phantasm
+max-hailstorm,ice,physical,10,,10,Max Hailstorm
+max-ooze,poison,physical,10,,10,Max Ooze
+max-geyser,water,physical,10,,10,Max Geyser
+max-airstream,flying,physical,10,,10,Max Airstream
+max-starfall,fairy,physical,10,,10,Max Starfall
+max-wyrmwind,dragon,physical,10,,10,Max Wyrmwind
+max-mindstorm,psychic,physical,10,,10,Max Mindstorm
+max-rockfall,rock,physical,10,,10,Max Rockfall
+max-quake,ground,physical,10,,10,Max Quake
+max-darkness,dark,physical,10,,10,Max Darkness
+max-overgrowth,grass,physical,10,,10,Max Overgrowth
+max-steelspike,steel,physical,10,,10,Max Steelspike
+clangorous-soul,dragon,status,,100,5,Clangorous Soul
+body-press,fighting,physical,80,100,10,Body Press
+decorate,fairy,status,,,15,Decorate
+drum-beating,grass,physical,80,100,10,Drum Beating
+snap-trap,grass,physical,35,100,15,Snap Trap
+pyro-ball,fire,physical,120,90,5,Pyro Ball
+behemoth-blade,steel,physical,100,100,5,Behemoth Blade
+behemoth-bash,steel,physical,100,100,5,Behemoth Bash
+aura-wheel,electric,physical,110,100,10,Aura Wheel
+breaking-swipe,dragon,physical,60,100,15,Breaking Swipe
+branch-poke,grass,physical,40,100,40,Branch Poke
+overdrive,electric,special,80,100,10,Overdrive
+apple-acid,grass,special,80,100,10,Apple Acid
+grav-apple,grass,physical,80,100,10,Grav Apple
+spirit-break,fairy,physical,75,100,15,Spirit Break
+strange-steam,fairy,special,90,95,10,Strange Steam
+life-dew,water,status,,,10,Life Dew
+obstruct,dark,status,,100,10,Obstruct
+false-surrender,dark,physical,80,,10,False Surrender
+meteor-assault,fighting,physical,150,100,5,Meteor Assault
+eternabeam,dragon,special,160,90,5,Eternabeam
+steel-beam,steel,special,140,95,5,Steel Beam
+expanding-force,psychic,special,80,100,10,Expanding Force
+steel-roller,steel,physical,130,100,5,Steel Roller
+scale-shot,dragon,physical,25,90,20,Scale Shot
+meteor-beam,rock,special,120,90,10,Meteor Beam
+shell-side-arm,poison,special,90,100,10,Shell Side Arm
+misty-explosion,fairy,special,100,100,5,Misty Explosion
+grassy-glide,grass,physical,55,100,20,Grassy Glide
+rising-voltage,electric,special,70,100,20,Rising Voltage
+terrain-pulse,normal,special,50,100,10,Terrain Pulse
+skitter-smack,bug,physical,70,90,10,Skitter Smack
+burning-jealousy,fire,special,70,100,5,Burning Jealousy
+lash-out,dark,physical,75,100,5,Lash Out
+poltergeist,ghost,physical,110,90,5,Poltergeist
+corrosive-gas,poison,status,,100,40,Corrosive Gas
+coaching,fighting,status,,,10,Coaching
+flip-turn,water,physical,60,100,20,Flip Turn
+triple-axel,ice,physical,20,90,10,Triple Axel
+dual-wingbeat,flying,physical,40,90,10,Dual Wingbeat
+scorching-sands,ground,special,70,100,10,Scorching Sands
+jungle-healing,grass,status,,,10,Jungle Healing
+wicked-blow,dark,physical,75,100,5,Wicked Blow
+surging-strikes,water,physical,25,100,5,Surging Strikes
+thunder-cage,electric,special,80,90,15,Thunder Cage
+dragon-energy,dragon,special,150,100,5,Dragon Energy
+freezing-glare,psychic,special,90,100,10,Freezing Glare
+fiery-wrath,dark,special,90,100,10,Fiery Wrath
+thunderous-kick,fighting,physical,90,100,10,Thunderous Kick
+glacial-lance,ice,physical,120,100,5,Glacial Lance
+astral-barrage,ghost,special,120,100,5,Astral Barrage
+eerie-spell,psychic,special,80,100,5,Eerie Spell
+dire-claw,poison,physical,80,100,15,Dire Claw
+psyshield-bash,psychic,physical,70,90,10,Psyshield Bash
+power-shift,normal,status,0,,10,Power Shift
+stone-axe,rock,physical,65,90,15,Stone Axe
+springtide-storm,fairy,special,100,80,5,Springtide Storm
+mystical-power,psychic,special,70,90,10,Mystical Power
+raging-fury,fire,physical,120,100,10,Raging Fury
+wave-crash,water,physical,120,100,10,Wave Crash
+chloroblast,grass,special,150,95,5,Chloroblast
+mountain-gale,ice,physical,100,85,10,Mountain Gale
+victory-dance,fighting,status,0,,10,Victory Dance
+headlong-rush,ground,physical,120,100,5,Headlong Rush
+barb-barrage,poison,physical,60,100,10,Barb Barrage
+esper-wing,psychic,special,80,100,10,Esper Wing
+bitter-malice,ghost,special,75,100,10,Bitter Malice
+shelter,steel,status,0,,10,Shelter
+triple-arrows,fighting,physical,90,100,10,Triple Arrows
+infernal-parade,ghost,special,60,100,15,Infernal Parade
+ceaseless-edge,dark,physical,65,90,15,Ceaseless Edge
+bleakwind-storm,flying,special,100,80,10,Bleakwind Storm
+wildbolt-storm,electric,special,100,80,10,Wildbolt Storm
+sandsear-storm,ground,special,100,80,10,Sandsear Storm
+lunar-blessing,psychic,status,0,,5,Lunar Blessing
+take-heart,psychic,status,0,,10,Take Heart
+tera-blast,normal,special,80,100,10,Tera Blast
+silk-trap,bug,status,0,,10,Silk Trap
+axe-kick,fighting,physical,120,90,10,Axe Kick
+last-respects,ghost,physical,50,100,10,Last Respects
+lumina-crash,psychic,special,80,100,10,Lumina Crash
+order-up,dragon,physical,80,100,10,Order Up
+jet-punch,water,physical,60,100,15,Jet Punch
+spicy-extract,grass,status,0,,15,Spicy Extract
+spin-out,steel,physical,100,100,5,Spin Out
+population-bomb,normal,physical,20,90,10,Population Bomb
+ice-spinner,ice,physical,80,100,15,Ice Spinner
+glaive-rush,dragon,physical,120,100,5,Glaive Rush
+revival-blessing,normal,status,0,,1,Revival Blessing
+salt-cure,rock,physical,40,100,15,Salt Cure
+triple-dive,water,physical,30,95,10,Triple Dive
+mortal-spin,poison,physical,30,100,15,Mortal Spin
+doodle,normal,status,0,100,10,Doodle
+fillet-away,normal,status,0,,10,Fillet Away
+kowtow-cleave,dark,physical,85,,10,Kowtow Cleave
+flower-trick,grass,physical,70,,10,Flower Trick
+torch-song,fire,special,80,100,10,Torch Song
+aqua-step,water,physical,80,100,10,Aqua Step
+raging-bull,normal,physical,90,100,10,Raging Bull
+make-it-rain,steel,special,120,100,5,Make It Rain
+psyblade,psychic,physical,80,100,15,Psyblade
+hydro-steam,water,special,80,100,15,Hydro Steam
+ruination,dark,special,1,90,10,Ruination
+collision-course,fighting,physical,100,100,5,Collision Course
+electro-drift,electric,special,100,100,5,Electro Drift
+shed-tail,normal,status,0,,10,Shed Tail
+chilly-reception,ice,status,0,,10,Chilly Reception
+tidy-up,normal,status,0,,10,Tidy Up
+snowscape,ice,status,0,,10,Snowscape
+pounce,bug,physical,50,100,20,Pounce
+trailblaze,grass,physical,50,100,20,Trailblaze
+chilling-water,water,special,50,100,20,Chilling Water
+hyper-drill,normal,physical,100,100,5,Hyper Drill
+twin-beam,psychic,special,40,100,10,Twin Beam
+rage-fist,ghost,physical,50,100,10,Rage Fist
+armor-cannon,fire,special,120,100,5,Armor Cannon
+bitter-blade,fire,physical,90,100,10,Bitter Blade
+double-shock,electric,physical,120,100,5,Double Shock
+gigaton-hammer,steel,physical,160,100,5,Gigaton Hammer
+comeuppance,dark,physical,1,100,10,Comeuppance
+aqua-cutter,water,physical,70,100,20,Aqua Cutter
+blazing-torque,fire,physical,80,100,10,Blazing Torque
+wicked-torque,dark,physical,80,100,10,Wicked Torque
+noxious-torque,poison,physical,100,100,10,Noxious Torque
+combat-torque,fighting,physical,100,100,10,Combat Torque
+magical-torque,fairy,physical,100,100,10,Magical Torque
+blood-moon,normal,special,140,100,5,Blood Moon
+matcha-gotcha,grass,special,80,90,15,Matcha Gotcha
+syrup-bomb,grass,special,60,85,10,Syrup Bomb
+ivy-cudgel,grass,physical,100,100,10,Ivy Cudgel
+electro-shot,electric,special,130,100,10,Electro Shot
+tera-starstorm,normal,special,120,100,5,Tera Starstorm
+fickle-beam,dragon,special,80,100,5,Fickle Beam
+burning-bulwark,fire,status,0,0,10,Burning Bulwark
+thunderclap,electric,special,70,100,5,Thunderclap
+mighty-cleave,rock,physical,95,100,5,Mighty Cleave
+tachyon-cutter,steel,special,50,0,10,Tachyon Cutter
+hard-press,steel,physical,0,100,10,Hard Press
+dragon-cheer,dragon,status,0,0,15,Dragon Cheer
+alluring-voice,fairy,special,80,100,10,Alluring Voice
+temper-flare,fire,physical,75,100,10,Temper Flare
+supercell-slam,electric,physical,100,95,15,Supercell Slam
+psychic-noise,psychic,special,75,100,10,Psychic Noise
+upper-hand,fighting,physical,65,100,15,Upper Hand
+malignant-chain,poison,special,100,100,5,Malignant Chain
+nihil-light,dragon,special,100,100,10,Nihil Light
