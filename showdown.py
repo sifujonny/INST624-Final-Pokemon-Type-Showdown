@@ -2,11 +2,13 @@
 Pokemon Type Showdown: which move types hit hardest and which are most effective?
 
 Run:  python3 showdown.py              (uses the saved data)
+      python3 showdown.py --refresh    (downloads fresh data from PokeAPI)
 """
 
 import os
 import sys
 import pandas as pd
+import requests
 import analysis
 import poke_api
 
@@ -22,7 +24,28 @@ MENU = """
 5. Save charts
 6. Quit
 """
+def download_data() -> None:
+    """Downloads the type chart and moves from PokeAPI and saves them."""
+    # NOTE (beyond the videos): makedirs() creates the data folder. Python can make
+    # a file but not the folder around it. exist_ok=True means no error if it exists.
+    os.makedirs("data", exist_ok=True)
+    print("Downloading from PokeAPI. This takes a few minutes...")
+    try:
+        poke_api.save_type_chart(poke_api.build_type_chart(), TYPE_FILE)
+        poke_api.save_moves(poke_api.build_move_list(), MOVE_FILE)
+        print("Data saved.")
+    # NOTE (beyond the videos): RequestException is the requests library's general
+    # error for any network problem (no internet, timeout, bad status code).
+    except requests.exceptions.RequestException as error:
+        print("Download failed. Check your internet connection.")
+        print(error)
+        # NOTE (beyond the videos): sys.exit() stops the program right away.
+        # The 1 means it ended because of an error.
+        sys.exit(1)
 
+
+# Tests
+# download_data()   # creates data/type_chart.csv and data/moves.csv
 
 def check_matchup(chart: dict) -> None:
     """Asks for an attack type and defending type(s), then prints the result."""
@@ -61,7 +84,9 @@ def main() -> None:
     # it a full path, dirname() keeps just the folder, and os.chdir() moves the
     # program into that folder.
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
-
+    refresh = len(sys.argv) > 1 and sys.argv[1] == "--refresh"
+    if refresh or not os.path.exists(TYPE_FILE) or not os.path.exists(MOVE_FILE):
+        download_data()
     chart = analysis.read_type_chart(TYPE_FILE)
     moves = analysis.load_moves(MOVE_FILE)
 
