@@ -116,8 +116,14 @@ def save_moves(moves: list, file_path: str) -> None:
     with open(file_path, "w") as output_file:
         output_file.write(",".join(columns) + "\n")
         for move in moves:
-            values = ["" if move[column] is None else str(move[column])
-                      for column in columns]
+            values = []
+            for column in columns:
+                text = "" if move[column] is None else str(move[column])
+                # A name with commas, like 10,000,000 Volt Thunderbolt, goes inside
+                # quotes so it stays one CSV column. Pandas understands the quotes.
+                if "," in text:
+                    text = '"' + text + '"'
+                values.append(text)
             output_file.write(",".join(values) + "\n")
 
 

@@ -717,7 +717,7 @@ tearful-look,normal,status,,,20,Tearful Look
 zing-zap,electric,physical,80,100,10,Zing Zap
 natures-madness,fairy,special,,90,10,Nature’s Madness
 multi-attack,normal,physical,120,100,10,Multi-Attack
-10-000-000-volt-thunderbolt,electric,special,195,,1,10,000,000 Volt Thunderbolt
+10-000-000-volt-thunderbolt,electric,special,195,,1,"10,000,000 Volt Thunderbolt"
 mind-blown,fire,special,150,100,5,Mind Blown
 plasma-fists,electric,physical,100,100,15,Plasma Fists
 photon-geyser,psychic,special,100,100,5,Photon Geyser

@@ -8,6 +8,7 @@ import os
 import sys
 import pandas as pd
 import analysis
+import poke_api
 
 TYPE_FILE = "data/type_chart.csv"
 MOVE_FILE = "data/moves.csv"
@@ -38,6 +39,20 @@ def check_matchup(chart: dict) -> None:
 # Tests
 # check_matchup(analysis.read_type_chart(TYPE_FILE))   # type fire, then grass
 
+def save_charts(chart: dict, moves: pd.DataFrame) -> None:
+    """Saves both charts as PNG files in the charts folder."""
+    # NOTE (beyond the videos): makedirs() creates the folder. exist_ok=True means
+    # no error if it is already there.
+    os.makedirs("charts", exist_ok=True)
+    analysis.save_strength_chart(analysis.rank_type_strength(moves),
+                                 "charts/strength_by_type.png")
+    analysis.save_matchup_heatmap(chart, poke_api.TYPE_NAMES,
+                                  "charts/type_matchups.png")
+    print("Saved charts/strength_by_type.png and charts/type_matchups.png")
+
+
+# Tests
+# save_charts(analysis.read_type_chart(TYPE_FILE), analysis.load_moves(MOVE_FILE))
 
 def main() -> None:
     """Loads the data, then shows the menu until the user quits."""
@@ -62,6 +77,8 @@ def main() -> None:
             check_matchup(chart)
         elif choice == "4":
             look_up_move(moves)
+        elif choice == "5":
+            save_charts(chart, moves)
         elif choice == "6":
             print("See you, Trainer!")
             keep_going = False
@@ -88,4 +105,5 @@ def look_up_move(moves: pd.DataFrame) -> None:
 
 # Tests
 # look_up_move(analysis.load_moves(MOVE_FILE))   # type flamethrower
+
 main()

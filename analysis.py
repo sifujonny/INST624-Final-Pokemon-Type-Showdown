@@ -1,6 +1,9 @@
 """Functions that answer questions about Pokemon types and moves."""
 
+import matplotlib.pyplot as plt
 import pandas as pd
+
+
 
 def read_type_chart(file_path: str) -> dict:
     """
@@ -123,3 +126,46 @@ def rank_type_strength(moves: pd.DataFrame) -> pd.DataFrame:
 
 # Tests
 # print(rank_type_strength(moves))
+
+def save_strength_chart(summary: pd.DataFrame, file_path: str) -> None:
+    """Saves a bar chart of average expected power by type."""
+    # NOTE (beyond the videos): matplotlib (plt) draws the chart. figure() starts a
+    # blank chart (size in inches), bar() draws the bars, xticks(rotation=60) tilts
+    # the labels, tight_layout() stops labels being cut off, savefig() writes the
+    # PNG file, and close() clears the chart from memory.
+    plt.figure(figsize=(11, 6))
+    plt.bar(summary.index, summary["expected_power"], color="crimson")
+    plt.title("Average expected move power by type")
+    plt.ylabel("Power x accuracy")
+    plt.xticks(rotation=60)
+    plt.tight_layout()
+    plt.savefig(file_path)
+    plt.close()
+
+
+# Tests
+# save_strength_chart(rank_type_strength(moves), "test_strength.png")
+
+
+def save_matchup_heatmap(chart: dict, type_names: tuple, file_path: str) -> None:
+    """Saves an 18 x 18 color grid of attack type against defense type."""
+    grid = [[chart[(attack, defense)] for defense in type_names]
+            for attack in type_names]
+    # NOTE (beyond the videos): imshow() paints the grid as colored squares. cmap
+    # picks the colors (red is weak, green is strong), vmin and vmax fix the scale
+    # from 0 to 2, colorbar() adds the color key, and xticks/yticks put a type name
+    # on each row and column.
+    plt.figure(figsize=(10, 9))
+    plt.imshow(grid, cmap="RdYlGn", vmin=0, vmax=2)
+    plt.colorbar(label="Damage multiplier")
+    plt.xticks(range(len(type_names)), type_names, rotation=90)
+    plt.yticks(range(len(type_names)), type_names)
+    plt.xlabel("Defending type")
+    plt.ylabel("Attacking type")
+    plt.tight_layout()
+    plt.savefig(file_path)
+    plt.close()
+
+
+# Tests
+# save_matchup_heatmap(chart, ("fire", "water"), "test_heatmap.png")
