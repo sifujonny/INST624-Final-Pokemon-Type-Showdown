@@ -1,5 +1,6 @@
 """Functions that answer questions about Pokemon types and moves."""
 
+import pandas as pd
 
 def read_type_chart(file_path: str) -> dict:
     """
@@ -47,3 +48,78 @@ def get_matchup(chart: dict, attack_type: str, defense_types: list) -> tuple:
 
 # print(get_matchup(chart, "fire", ["grass", "steel"]))   # (4.0, "It's super effective!")
 # print(get_matchup(chart, "normal", ["ghost"]))          # (0.0, 'It has no effect.')
+
+def rank_type_effectiveness(chart: dict) -> pd.DataFrame:
+    """
+    Counts, for each attack type, how many types it hits for double,
+    half and no damage. Sorted from most to least effective.
+    """
+    records = {}
+    for (attack_type, defense_type), multiplier in chart.items():
+        if attack_type not in records:
+            records[attack_type] = {"type": attack_type, "super_effective": 0,
+                                    "resisted": 0, "no_effect": 0}
+        if multiplier == 2:
+            records[attack_type]["super_effective"] += 1
+        elif multiplier == 0.5:
+            records[attack_type]["resisted"] += 1
+        elif multiplier == 0:
+            records[attack_type]["no_effect"] += 1
+
+    # NOTE (beyond the videos): pd.DataFrame() builds a table from a list of
+    # dictionaries, one row per dictionary. Then table["score"] = ... adds a new
+    # column calculated for every row at once.
+    table = pd.DataFrame(list(records.values()))
+    table["score"] = table["super_effective"] - table["resisted"] - table["no_effect"]
+    # NOTE (beyond the videos): sort_values() orders the rows by a column, and by
+    # a second column when the first one ties. ascending=False puts the biggest first.
+    return table.sort_values(by=["score", "super_effective"], ascending=False)
+
+
+# Tests
+# print(rank_type_effectiveness(chart).head(3))
+
+
+def load_moves(file_path: str) -> pd.DataFrame:
+    """Loads the move CSV into a pandas DataFrame."""
+    # NOTE (beyond the videos): read_csv() loads a CSV file into a DataFrame,
+    # a Pandas table you can filter, sort and group.
+    return pd.read_csv(file_path)
+
+
+# Tests
+# moves = load_moves("data/moves.csv")
+# print(moves.head())
+
+
+def rank_type_strength(moves: pd.DataFrame) -> pd.DataFrame:
+    """
+    Summarizes damaging moves by type. Expected power is power x accuracy.
+    Moves with no listed accuracy are treated as always hitting.
+    One-use moves (PP of 1, mostly Z-Moves) are left out.
+    """
+    # NOTE (beyond the videos): moves[condition] keeps only the rows where the
+    # condition is true. Here it drops the one-use moves (PP of 1).
+    usable = moves[moves["pp"] != 1]
+    # NOTE (beyond the videos): dropna(subset=["power"]) removes rows with no power
+    # (status moves like Growl). .copy() makes a separate table so adding a column
+    # below does not touch the original.
+    damaging = usable.dropna(subset=["power"]).copy()
+    # NOTE (beyond the videos): fillna(100) fills the empty accuracy cells with 100,
+    # because moves with no accuracy listed never miss.
+    damaging["expected_power"] = (damaging["power"]
+                                  * damaging["accuracy"].fillna(100) / 100)
+    # NOTE (beyond the videos): groupby("type") puts all moves of the same type in
+    # one group. agg() then calculates one result per group: count, mean, max.
+    summary = damaging.groupby("type").agg(
+        moves=("name", "count"),
+        average_power=("power", "mean"),
+        expected_power=("expected_power", "mean"),
+        max_power=("power", "max"),
+    )
+    # NOTE (beyond the videos): round(1) keeps one decimal place.
+    return summary.round(1).sort_values(by="expected_power", ascending=False)
+
+
+# Tests
+# print(rank_type_strength(moves))

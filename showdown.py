@@ -6,7 +6,7 @@ Run:  python3 showdown.py              (uses the saved data)
 
 import os
 import sys
-
+import pandas as pd
 import analysis
 
 TYPE_FILE = "data/type_chart.csv"
@@ -48,13 +48,20 @@ def main() -> None:
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
     chart = analysis.read_type_chart(TYPE_FILE)
+    moves = analysis.load_moves(MOVE_FILE)
 
     keep_going = True
     while keep_going:
         print(MENU)
         choice = input("Pick a number: ").strip()
-        if choice == "3":
+        if choice == "1":
+            print(analysis.rank_type_strength(moves).to_string())
+        elif choice == "2":
+            print(analysis.rank_type_effectiveness(chart).to_string(index=False))
+        elif choice == "3":
             check_matchup(chart)
+        elif choice == "4":
+            look_up_move(moves)
         elif choice == "6":
             print("See you, Trainer!")
             keep_going = False
@@ -65,5 +72,20 @@ def main() -> None:
 # Tests
 # main()   # opens the menu; pick 6 to quit
 
+def look_up_move(moves: pd.DataFrame) -> None:
+    """Asks for a move name and prints its details."""
+    move_name = input("Move name, like flamethrower: ").strip().lower().replace(" ", "-")
+    # NOTE (beyond the videos): moves[condition] keeps only the table rows where
+    # the condition is true, so this finds the row(s) for the move name typed.
+    match = moves[moves["name"] == move_name]
+    if len(match) == 0:
+        print("No move called " + move_name + ".")
+    else:
+        # NOTE (beyond the videos): to_string() prints the table as plain text,
+        # and index=False hides the row numbers.
+        print(match.to_string(index=False))
 
+
+# Tests
+# look_up_move(analysis.load_moves(MOVE_FILE))   # type flamethrower
 main()
